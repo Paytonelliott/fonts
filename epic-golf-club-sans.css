@@ -1,0 +1,26 @@
+/* Epic Golf Club Sans (Regular 400, Medium 500)
+   Host this folder on GitHub Pages at https://paytonelliott.github.io/fonts/
+   Then use this CSS URL in Beefree: https://paytonelliott.github.io/fonts/epic-golf-club-sans.css
+   Keep this file dedicated to @font-face only. */
+
+@font-face {
+  font-family: "Epic Golf Club Sans";
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+  src:
+    url("https://paytonelliott.github.io/fonts/EGC-Sans-Regular.woff2") format("woff2"),
+    url("https://paytonelliott.github.io/fonts/EGC-Sans-Regular.woff") format("woff"),
+    url("https://paytonelliott.github.io/fonts/EGC-SansRegular.ttf") format("truetype");
+}
+
+@font-face {
+  font-family: "Epic Golf Club Sans";
+  font-style: normal;
+  font-weight: 500;
+  font-display: swap;
+  src:
+    url("https://paytonelliott.github.io/fonts/EGC-Sans-Medium.woff2") format("woff2"),
+    url("https://paytonelliott.github.io/fonts/EGC-Sans-Medium.woff") format("woff"),
+    url("https://paytonelliott.github.io/fonts/EGC-SansMedium.ttf") format("truetype");
+}
